@@ -1,0 +1,6 @@
+{
+  "name": "GLXRY — Official Artist Website",
+  "description": "Official artist website for GLXRY, vocalist and songwriter from Dallas, TX. Stream the Mahogany Cream and Velvet Noel catalog via BandLab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
